@@ -1,0 +1,1202 @@
+[
+  {
+    "video_id": "01735",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woods making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00841",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The hissing steam escapes as the tool motor hums, while a floor duster and mop lay on the carpeted floor."
+  },
+  {
+    "video_id": "01670",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A man in a black striped Blue tshirt was playing an instrument in the room, his hands pressing constantly to make the sound of it."
+  },
+  {
+    "video_id": "01441",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the guitar visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00584",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the spray can making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00037",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the frog visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00580",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00586",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01866",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the laughing man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02042",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01934",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The seats are filled with paper cups and white liquids, with a cheerful Christmas music in the background."
+  },
+  {
+    "video_id": "01211",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The serene cityscape from the top of a tall building is accompanied by a mix of light music and distant birds sound with the gentle wind."
+  },
+  {
+    "video_id": "00683",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wooden floor making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01316",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cat making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02258",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the water making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00342",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the street making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02258",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00497",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01513",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00281",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00117",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01500",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00225",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the bus engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00730",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00932",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00969",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tree making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00650",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the bed making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00151",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The dark clouds loom over the town with red roofs as the continuous hisses and static fill the air."
+  },
+  {
+    "video_id": "00127",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the people visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00954",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01391",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00553",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01986",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In the park, a black crow turns its head, and a voice is heard."
+  },
+  {
+    "video_id": "01342",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wood making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00960",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00745",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the stove visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00364",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the children making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00055",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the horse visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00645",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01070",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01792",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the forklift making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01281",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "02130",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the birds making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00814",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the boat engine visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01083",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the boy making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02172",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01644",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the toy car making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00933",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In a garden, a person speaks with the buzzing of nearby insects while a wooden box with bees on top of it sits nearby."
+  },
+  {
+    "video_id": "00653",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the dish making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00630",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A black train with graffiti on it blows its horns while traveling down tracks near trees and a large building."
+  },
+  {
+    "video_id": "00707",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the train making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01699",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00129",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the people making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00644",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00938",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the plastic cup making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02140",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01111",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00254",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02161",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00615",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the children making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01649",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the photograph on the wall making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00688",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02224",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01918",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the child making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01760",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00292",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01158",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the vehicle making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02297",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01888",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "Outside on the barren mountain, a sigh accompanied by the sound of the wind, many climbers are seen stopping."
+  },
+  {
+    "video_id": "00920",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00181",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the clouds making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01680",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00093",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00700",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00530",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the water visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00291",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01834",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00568",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00194",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tennis balls making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00532",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02299",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00064",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": " A train horn blares, and a train passes by a road with a red traffic light and a gate with a sign."
+  },
+  {
+    "video_id": "01822",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00983",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the emergency vehicle making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02118",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00955",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wind making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00064",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the train making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02040",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the spray visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00904",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The muffled rock music plays as plastic clicks echo, amidst the audio static hiss, capturing the chaotic aftermath of a car accident scene with a white truck involved."
+  },
+  {
+    "video_id": "02298",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00181",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00958",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01675",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the water visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01964",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the pipes making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00259",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01208",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01878",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the baby visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01991",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the equipment making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00502",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "As a woman speaks affectionately, a pig oinks  on the bed."
+  },
+  {
+    "video_id": "01634",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01300",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the drum making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01404",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the skateboard making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00279",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sheep making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01748",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the bucket making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02042",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00940",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In the midst of a tropical rainforest, a small hut stands surrounded by lush trees as rain falls gently, accompanied by the distant hums of traffic."
+  },
+  {
+    "video_id": "00518",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00489",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the drill making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01288",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A woman sat at the table and opened a box and heard the sound."
+  },
+  {
+    "video_id": "00348",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "On stage at an event, a man and a woman engage in conversation, a bell rings, and a cat meows, and a crowd applause."
+  },
+  {
+    "video_id": "01348",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02034",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the vacuum cleaner making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00767",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00208",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00983",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the emergency vehicle visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01838",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "Outside, a man said, the sound of pigs appeared around so many trees."
+  },
+  {
+    "video_id": "02314",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "To the music, two men in white vests sang and danced in front of a dazzling with background music."
+  },
+  {
+    "video_id": "00225",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The double decker bus with an advertisement on its side humans as it slows down and speeds up while driving down the street next to a traffic light."
+  },
+  {
+    "video_id": "01971",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00443",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tall building making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01601",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00845",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the towel making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00923",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the car engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02294",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The number starts to count down on the microwave screen after a person makes a beeping sound by pressing a button on the microwave."
+  },
+  {
+    "video_id": "01554",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01518",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A machine was left in the clearing, said the man next to it. The machine was running without stopping."
+  },
+  {
+    "video_id": "00656",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the turbin making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02124",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A house is burning with white smoke, and there is a noise and a man's voice."
+  },
+  {
+    "video_id": "00623",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01928",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00444",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00203",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02020",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the fire alarm making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01564",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00721",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sewing machine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01694",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the chair making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01238",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cars making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02110",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01091",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00039",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02112",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01303",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the talking woman visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00403",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A birds chirping sound the wire fence at various animals, accompanied by the soothing sounds ."
+  },
+  {
+    "video_id": "02173",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the square boxes making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00607",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "A woman's voice is heard as a white parrot perched on a bed with a towel over its shoulder and head whistles, followed by a woman whistling."
+  },
+  {
+    "video_id": "01704",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the music source visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01081",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the toilet making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01786",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the drum making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00661",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In a cacophony of sounds, ducks quack and chirp while a rooster crows, as a crowd talks in the background, while a duck and a bird peer through the bars of their cages at the zoo."
+  },
+  {
+    "video_id": "01718",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the dog making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01406",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01822",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wall making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00544",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02172",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the square boxes making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00471",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The sound of a horn blares as wind gusts through the trees, accompanying the rumble of a motor vehicle engine, while a yellow bus drives down a street lined with trees and parked vehicles."
+  },
+  {
+    "video_id": "01150",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sponge making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00683",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the beeping device visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00507",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the road making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01394",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "The two tigers were fighting and playing, with rockery behind them, the man's voice and the tiger's roar in the background."
+  },
+  {
+    "video_id": "01340",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "One cow lay on the grass of the farm, licking the other cow, and the sound of the cow's barking came from time to time."
+  },
+  {
+    "video_id": "00098",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00730",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00051",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the car air bag visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00127",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "In a bustling kitchen, the sound of a machine clicking is heard as a person mixes pink cotton candy in a bowl."
+  },
+  {
+    "video_id": "00485",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02299",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the violin making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02126",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00164",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01870",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00231",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01817",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cage making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02314",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00181",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the white balls visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01645",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the car making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00541",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00228",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00839",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sewing machine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01440",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the bowl making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01096",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01318",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01469",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01813",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the water making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00080",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00481",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01588",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the water making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00313",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02294",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the number making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01647",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the truck visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01849",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00544",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the rope making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00896",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the water visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00973",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the ocean waves making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01748",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the grass making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02292",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the grass making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01965",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the train visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01574",
+    "task": "AV Captioning",
+    "text": "Describe what you see and hear in a single sentence.",
+    "label": "Several people were coughing , and a group of people came out of the room and coughed with their hands over their mouths, followed by a woman's voice."
+  },
+  {
+    "video_id": "00852",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the children visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01679",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "00913",
+    "task": "AV Matching",
+    "text": "Are the contexts of audio and visual content matching?",
+    "label": "No"
+  },
+  {
+    "video_id": "01930",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the background musical instrument making sound in the audio?",
+    "label": "No"
+  }
+]

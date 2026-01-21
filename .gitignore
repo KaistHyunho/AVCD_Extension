@@ -1,0 +1,25 @@
+# env / caches
+avcd-venv/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+wandb/
+
+# large / weights / binaries
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.so
+*.whl
+
+# dataset heavy parts
+AVHBench/videos/
+AVHBench/videos.zip
+mini/videos/
+
+# common logs (원하면 flashattn_build.log만 예외로 관리해도 됨)
+*.log
+!flashattn_build.log
